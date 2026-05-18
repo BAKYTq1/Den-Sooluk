@@ -1,0 +1,43 @@
+.card {
+  background: #ffffff;
+  border-radius: 20px; /* Большой радиус как на image_a120ba.png */
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  
+  /* Мягкая тень, которая создает объем */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.02);
+  border: 1px solid #f9fafb;
+  
+  /* Для корректной работы карусели */
+  height: 100%;
+  min-height: 180px;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px); /* Легкий интерактив при наведении */
+}
+
+.stars {
+  font-size: 18px;
+  display: flex;
+  gap: 2px;
+}
+
+.quote {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #4b5563; /* Серый оттенок текста из примера */
+  font-style: italic;
+  margin: 0;
+  flex-grow: 1; /* Чтобы подпись всегда была снизу */
+}
+
+.patient {
+  font-size: 15px;
+  font-weight: 500;
+  color: #111827; /* Темный цвет для имени */
+  margin-top: 4px;
+}

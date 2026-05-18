@@ -1,0 +1,36 @@
+.grid {
+  display: grid;
+  gap: 24px;
+  
+  /* Принудительная карусель для всех разрешений */
+  grid-auto-flow: column; 
+  grid-auto-columns: 320px; /* Фиксированная ширина карточки */
+  
+  /* Включаем горизонтальный скролл */
+  overflow-x: auto;
+  padding: 10px 20px 30px 20px; 
+  
+  /* Плавный скролл и "примагничивание" к карточкам */
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  
+  /* Скрываем стандартный скроллбар */
+  scrollbar-width: none; /* Firefox */
+}
+
+.grid::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Edge */
+}
+
+/* Настройка дочерних элементов (карточек) */
+.grid > div {
+  scroll-snap-align: start;
+  flex-shrink: 0; /* Чтобы карточки не сжимались */
+}
+
+/* Если на больших экранах нужно чуть увеличить карточки */
+@media (min-width: 1200px) {
+  .grid {
+    grid-auto-columns: 380px; 
+  }
+}

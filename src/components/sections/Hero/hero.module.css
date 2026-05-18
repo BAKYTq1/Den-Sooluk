@@ -1,0 +1,37 @@
+.hero {
+  padding: 5rem 0 3.5rem;
+}
+
+.layout {
+  display: grid;
+  gap: var(--space-xl);
+  align-items: center;
+}
+
+.title {
+  margin: 0;
+  font-size: clamp(2rem, 6vw, 3.2rem);
+  line-height: 1.15;
+}
+
+.title span {
+  color: var(--color-primary);
+}
+
+.subtitle {
+  color: var(--color-muted);
+  margin: 1rem 0 1.4rem;
+}
+
+.card {
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+  padding: 1.75rem;
+}
+
+@media (min-width: 900px) {
+  .layout {
+    grid-template-columns: 1.2fr 1fr;
+  }
+}

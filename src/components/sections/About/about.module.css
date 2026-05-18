@@ -1,0 +1,15 @@
+.about {
+  background: #fff;
+}
+
+.content {
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+  padding: 1.5rem;
+}
+
+.text {
+  color: var(--color-muted);
+  margin: 0;
+}
